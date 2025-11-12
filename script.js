@@ -22,3 +22,23 @@ function displayArray(){
         document.writeln(element);
     }));
 }
+
+function objExample(){
+    let myObj = {};
+    let name = prompt ("Enter your name");
+    let age = prompt ("Enter your age");
+    let address = prompt ("Enter your address");
+    myObj.name = name;
+    myObj.age = parseInt(age);
+    myObj.address = address;
+    alert(myObj.name);
+    alert(myObj.age); 
+    alert(myObj.address);
+    alert(JSON.stringify(myObj));
+    let newName = prompt('Enter a new name');
+    myObj.name = newName;
+    alert(myObj.name);
+    alert(myObj.age); 
+    alert(myObj.address);
+    alert(JSON.stringify(myObj));
+}
