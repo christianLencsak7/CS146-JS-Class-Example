@@ -14,3 +14,11 @@ function inputNumbers (){
 function addTwoNumbers(firstNumber, secondNumber){
     return parseInt(firstNumber) + parseInt(secondNumber);
 }
+
+function displayArray(){
+    let myArr = [50, 'Christian', 10, 15, 45, 'John'];
+
+    myArr.forEach((element =>{
+        document.writeln(element);
+    }));
+}
